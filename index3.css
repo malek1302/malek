@@ -1,0 +1,111 @@
+:root{
+ --bahi:rgb(52, 20, 194) ;
+ --massa:black;
+ --malek:rgb(203, 3, 3);
+ --mohamed:rgba(28, 206, 28, 0.806);
+ --maged:rgb(218, 218, 26);
+}
+
+body {
+            font-family: sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: rgb(237, 231, 231);
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+            overflow-x: hidden;
+        
+        }
+
+/***page title*/
+        .main-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background-color: rgb(217, 209, 209);
+            padding: 20px 40px;
+            color: white;
+        }
+
+        .header-icon {
+            display: flex;
+            align-items: center;
+            /* Fixed excessive 100px gap to a balanced, responsive gap */
+            gap: 24px; 
+        }
+        .main-header h1{
+            margin: 0;
+            color: var(--massa);
+            text-shadow: 2px 5px 2px var(--bahi);
+        }
+        table{
+            width: 100%;
+            border-collapse: separate;
+            background-color: var(--bahi);
+            box-shadow: 0 5px 9px var(--bahi);
+        }
+
+        th{
+        background-color: var(--maged);
+        color: var(--massa);
+        text-align: left;
+        padding: 20px;
+        font-size: 20px;
+        }
+
+        td{
+            padding: 20px;
+            color: var(--malek);
+            font-size: 20px;
+        }
+        tr:nth-child(even) {
+            background-color: var(--malek);
+        }
+
+        tr:hover {
+            background-color: var(--mohamed);
+        }
+        section.malek {
+            display: flex;
+            justify-content: center;
+            flex-wrap: nowrap;
+            gap: 20px;
+            margin-top: 20px 0;
+        }
+        .malek img {
+            width: 300px;
+            max-width: 100%;
+            height: auto;
+            border: 2px solid var(--massa);
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+        }
+
+.button {
+  background-color: red;
+  border: none;
+  color: white;
+  padding: 15px 32px;
+  text-align: center;
+  text-decoration: none;
+  display: inline-block;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+        footer {
+            background-color: var(--massa);
+            color: var(--mohamed);
+            text-align: center;
+            padding: 10px 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 14px;
+            font-weight: bold;
+            margin-top: 0;
+        }
+        .page-numbers{
+            text-align: right;
+        }
